@@ -1,64 +1,108 @@
 /**
- * Central portfolio data — generated from Sushmita's resume (Sushmita_dasari.pdf).
+ * Central portfolio data — generated from Yash Ramkrushna Kawde's resume.
  * Every fact on the site comes from this file. Update it here and the whole site follows.
- * Nothing here should be added unless it appears on the resume.
  */
 
 export type Palette = { from: string; via: string; to: string; accent: string };
 
-export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  displayName: 'Sushmita Dasari',
-  firstName: 'SUSHMITA',
+export const profile: {
+  fullName: string;
+  displayName: string;
+  firstName: string;
+  firstNameTitle: string;
+  seriesTag: string;
+  originalLabel: string;
+  badgeLabel: string;
+  role: string;
+  primaryFocus: string;
+  primaryFocusSub: string;
+  tagline: string[];
+  intro: string;
+  location: string;
+  phone: string;
+  email: string;
+  links: { linkedin?: string; github?: string };
+  resumePdf?: string;
+  portrait?: { src: string; srcSet: string; alt: string };
+  interests: string[];
+  reference: { name: string; email: string; phone: string };
+} = {
+  fullName: 'Yash Ramkrushna Kawde',
+  displayName: 'Yash Kawde',
+  firstName: 'YASH',
+  firstNameTitle: 'Yash',
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
-  originalLabel: 'A DASARI ORIGINAL',
-  role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
+  originalLabel: 'A KAWDE ORIGINAL',
+  badgeLabel: 'SEC·OPS',
+  role: 'Cyber Security Student',
+  primaryFocus: 'Cyber Security',
+  primaryFocusSub: 'Ethical Hacking · Networking · Linux',
+  tagline: ['Cyber Security', 'Ethical Hacking', 'Networking', 'Python'],
   intro:
-    'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
-  location: 'Surampalem, Andhra Pradesh',
-  email: 'sushmitadasari17@gmail.com',
+    'Motivated Cyber Security student with knowledge of networking, ethical hacking, Linux, and security fundamentals. Passionate about penetration testing, system security, and learning modern cybersecurity tools.',
+  location: 'Vaijapur, Maharashtra (423701)',
+  phone: '+91 8237472613',
+  email: 'kawdeyash26@gmail.com',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    // Add your LinkedIn & GitHub URLs here when ready:
+    // linkedin: 'https://www.linkedin.com/in/your-handle/',
+    // github: 'https://github.com/your-username',
   },
-  resumePdf: '/assets/Sushmita_Dasari_Resume.pdf',
-  portrait: {
-    src: '/assets/portrait-720.webp',
-    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    alt: 'Portrait of Sushmita Dasari',
+  // Drop your PDF into public/assets/Yash_Kawde_Resume.pdf and uncomment:
+  // resumePdf: '/assets/Yash_Kawde_Resume.pdf',
+  // Run `npm run images` after placing pic1.jpeg & pic.png in the project root, then uncomment:
+  // portrait: {
+  //   src: '/assets/portrait-720.webp',
+  //   srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
+  //   alt: 'Portrait of Yash Ramkrushna Kawde',
+  // },
+  interests: ['Penetration Testing', 'System Security', 'Modern Cybersecurity Tools'],
+  reference: {
+    name: 'Sanjivani University',
+    email: 'sanjivaniuniversity@sanjivani.edu.in',
+    phone: '9137700700',
   },
-  interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
 };
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'Bachelor of Technology — Artificial Intelligence and Machine Learning',
-    period: 'October 2023 – Present',
-    score: 'CGPA 9.10',
+    school: 'Sanjivani University',
+    place: 'Maharashtra',
+    degree: 'B.Tech in Cyber Security (Pursuing)',
+    period: '2025 – Present',
+    score: 'Pursuing',
   },
   {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
-    degree: 'BIEAP — MPC',
-    period: 'June 2021 – May 2023',
-    score: 'Score 925/1000',
+    school: 'Maharashtra Board',
+    place: 'Maharashtra',
+    degree: 'Higher Secondary (12th Science)',
+    period: '2024 – 2025',
+    score: '60.00%',
   },
 ];
 
 export const experience = [
   {
-    company: 'Technical Hub Pvt Ltd',
-    role: 'Trainee',
-    place: 'Surampalem, AP',
-    period: 'May 2025 – June 2026',
+    company: 'Freelancer',
+    role: 'Cybersecurity & IT Consultant',
+    place: 'Remote / Independent',
+    period: '2023 – Present',
     points: [
-      'Completed one year of intensive Full-Stack Development (FSD) training covering frontend, backend, database integration, and deployment workflows.',
-      'Developed responsive and functional web applications by implementing user interfaces, server-side logic, and database connectivity.',
-      'Deployed and managed web applications while applying version control, debugging, and end-to-end development practices.',
+      'Website security auditing and basic penetration testing for small businesses, websites, and apps.',
+      'Vulnerability assessment and reporting, malware scanning, and system cleanup.',
+      'Wi-Fi and network security setup, troubleshooting, firewall, and antivirus configuration.',
+      'Secure WordPress setup and protection, social media and account security consultation, and cybersecurity awareness training for students or staff.',
+    ],
+  },
+  {
+    company: 'DJ Spectra Committee — Sanjivani University',
+    role: 'Photography Head',
+    place: 'Sanjivani University',
+    period: 'University Events',
+    points: [
+      'Managed event shoots across Sanjivani University and led the photography team during campus events.',
+      'Handled backend event technical operations including screen displaying and audio controlling.',
     ],
   },
 ];
@@ -75,7 +119,6 @@ export type Project = {
   build: string[];
   features: string[];
   metrics: Metric[];
-  /** Omit when the repository isn't public — the GitHub button is hidden instead of linking to a 404. */
   github?: string;
   palette: Palette;
   motif: 'shield' | 'flow' | 'tenants';
@@ -83,87 +126,142 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'policyguard-ai',
-    title: 'PolicyGuard AI',
-    year: '2026',
-    genre: 'AI • NLP • LLM',
-    logline: 'An AI-powered policy analysis platform across web, browser extension, mobile and desktop applications.',
-    stack: ['Python', 'NLP', 'LLM', 'REST API'],
+    id: 'password-strength-checker',
+    title: 'Password Strength Checker',
+    year: 'Project',
+    genre: 'Python • Security Fundamentals',
+    logline: 'A Python utility that evaluates password complexity and resilience against common weaknesses.',
+    stack: ['Python', 'Cybersecurity', 'Security Fundamentals'],
     build: [
-      'Built an AI-powered policy analysis platform across web, browser extension, mobile, and desktop applications, processing 500+ policy documents with 92% accuracy and reducing manual review time by 60% across 8 policy categories.',
-      'Engineered LLM-based Q&A, key-information extraction, and REST API integration for 10+ document types, enabling real-time policy insights and reducing decision turnaround time by 45%.',
+      'Built in Python to evaluate password entropy, character diversity, length, and weak-pattern risks.',
+      'Designed to encourage stronger credential hygiene as part of foundational security practice.',
     ],
     features: [
-      'LLM-based Q&A over policy documents',
-      'Key-information extraction',
-      'REST API integration for 10+ document types',
-      'Web, browser extension, mobile & desktop apps',
-      'Real-time policy insights',
+      'Length and character-class validation',
+      'Strength scoring and feedback',
+      'Built with Python',
     ],
-    metrics: [
-      { value: '500+', label: 'policy documents processed' },
-      { value: '92%', label: 'accuracy' },
-      { value: '60%', label: 'less manual review time' },
-      { value: '45%', label: 'faster decision turnaround' },
-      { value: '8', label: 'policy categories' },
-    ],
-    // The resume links to https://github.com/Sushmitadasari/PolicyGuard-AI, which is not public yet (404).
-    // Add `github: 'https://github.com/Sushmitadasari/PolicyGuard-AI',` back once the repo is public.
+    metrics: [],
     palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
     motif: 'shield',
   },
   {
-    id: 'payment-gateway',
-    title: 'Payment Gateway System',
-    year: '2026',
-    genre: 'Full-Stack • Fintech • Microservices',
-    logline: 'A full-stack UPI & card payment gateway built around a strict payment state machine.',
-    stack: ['Node.js', 'Express', 'PostgreSQL', 'React', 'Docker'],
+    id: 'keylogger-detection-tool',
+    title: 'Simple Keylogger Detection Tool',
+    year: 'Project',
+    genre: 'Endpoint Security • Defense',
+    logline: 'A detection tool focused on identifying suspicious keylogging behavior on a host system.',
+    stack: ['Cybersecurity', 'System Security', 'Programming'],
     build: [
-      'Built full-stack UPI & card payment gateway processing 1,000+ transactions at 99.8% uptime with a strict payment state machine (processing → success/failed).',
-      'Dockerized microservice architecture cut deployment setup by 70%; backend optimizations reduced API response time by 40% and tripled throughput under load.',
+      'Developed a lightweight detection tool aimed at spotting anomalous processes and potential keylogger activity.',
+      'Applies system security fundamentals and malware awareness principles.',
     ],
     features: [
-      'UPI & card payments',
-      'Strict payment state machine (processing → success / failed)',
-      'Dockerized microservice architecture',
-      'Backend optimizations for load',
+      'Process and activity inspection',
+      'Host-level threat awareness',
+      'Lightweight diagnostic workflow',
     ],
-    metrics: [
-      { value: '1,000+', label: 'transactions processed' },
-      { value: '99.8%', label: 'uptime' },
-      { value: '70%', label: 'less deployment setup' },
-      { value: '40%', label: 'faster API response' },
-      { value: '3×', label: 'throughput under load' },
-    ],
-    github: 'https://github.com/Sushmitadasari/Payment-gateway-system-Project',
+    metrics: [],
     palette: { from: '#1a0d02', via: '#8a4a07', to: '#0a0806', accent: '#ffb547' },
+    motif: 'shield',
+  },
+  {
+    id: 'network-scanner',
+    title: 'Network Scanner',
+    year: 'Project',
+    genre: 'Python • Networking',
+    logline: 'A Python-based network scanner for discovering active hosts and inspecting local network visibility.',
+    stack: ['Python', 'Networking', 'Security Tools'],
+    build: [
+      'Created a Python network scanning script to probe subnets, identify reachable hosts, and map network endpoints.',
+      'Supports reconnaissance and basic network troubleshooting workflows.',
+    ],
+    features: [
+      'Active host discovery',
+      'Python-driven network probing',
+      'Clear terminal output for diagnostics',
+    ],
+    metrics: [],
+    palette: { from: '#04121f', via: '#0f4c6e', to: '#05080d', accent: '#4cc9ff' },
     motif: 'flow',
   },
   {
-    id: 'multi-tenant-saas',
-    title: 'Multi-Tenant SaaS Platform',
-    year: '2026',
-    genre: 'SaaS • Security • DevOps',
-    logline: 'Shared-database multi-tenancy with strict tenant isolation and 4-level JWT/RBAC.',
-    stack: ['Node.js', 'React', 'PostgreSQL', 'Docker Compose'],
+    id: 'login-authentication-system',
+    title: 'Login Authentication System',
+    year: 'Project',
+    genre: 'Access Control • Application Security',
+    logline: 'An authentication workflow implementing user verification and secure access control fundamentals.',
+    stack: ['Programming', 'Cybersecurity', 'Access Control'],
     build: [
-      'Architected shared-database multi-tenancy for 50+ concurrent tenants with strict tenant_id isolation and 4-level JWT/RBAC, achieving zero unauthorized-access incidents across 200+ users.',
-      'Implemented Docker Compose one-command deployment, reducing environment setup time from 45 minutes to under 2 minutes.',
+      'Implemented a login authentication system covering credential verification and protected entry flows.',
+      'Built with attention to common authentication security pitfalls.',
     ],
     features: [
-      'Shared-database multi-tenancy',
-      'Strict tenant_id isolation',
-      '4-level JWT / RBAC',
-      'One-command Docker Compose deployment',
+      'Credential validation flow',
+      'Protected login handling',
+      'Access control fundamentals',
     ],
-    metrics: [
-      { value: '50+', label: 'concurrent tenants' },
-      { value: '200+', label: 'users' },
-      { value: '0', label: 'unauthorized-access incidents' },
-      { value: '45m → <2m', label: 'environment setup time' },
+    metrics: [],
+    palette: { from: '#120822', via: '#3d1a6e', to: '#07060c', accent: '#b98bff' },
+    motif: 'tenants',
+  },
+  {
+    id: 'phishing-link-detection',
+    title: 'Phishing Link Detection',
+    year: 'Project',
+    genre: 'Threat Detection • Web Security',
+    logline: 'A link analysis tool for flagging suspicious URLs and potential phishing indicators.',
+    stack: ['Cybersecurity', 'Programming', 'Threat Analysis'],
+    build: [
+      'Built a phishing link detection utility to inspect URL structure and highlight deceptive patterns.',
+      'Supports safer browsing and cybersecurity awareness for everyday users.',
     ],
-    github: 'https://github.com/Sushmitadasari/Multi-Tenant-SaaS-Platform',
+    features: [
+      'Suspicious URL pattern checks',
+      'Phishing indicator screening',
+      'Awareness-focused threat analysis',
+    ],
+    metrics: [],
+    palette: { from: '#24060b', via: '#6e0d1d', to: '#09070a', accent: '#ff3d5a' },
+    motif: 'shield',
+  },
+  {
+    id: 'port-scanner',
+    title: 'Port Scanner',
+    year: 'Project',
+    genre: 'Networking • Recon',
+    logline: 'A port scanning utility to enumerate open network ports and exposed services on a target host.',
+    stack: ['Networking', 'Programming', 'Penetration Testing'],
+    build: [
+      'Engineered a port scanner to test TCP connectivity across port ranges and identify listening services.',
+      'Applied during foundational vulnerability assessment and network auditing practice.',
+    ],
+    features: [
+      'Target port enumeration',
+      'Service exposure checks',
+      'Foundational recon utility',
+    ],
+    metrics: [],
+    palette: { from: '#03150f', via: '#0d5a40', to: '#050a08', accent: '#46e3a8' },
+    motif: 'flow',
+  },
+  {
+    id: 'packet-sniffer',
+    title: 'Packet Sniffer',
+    year: 'Project',
+    genre: 'Networking • Traffic Analysis',
+    logline: 'A packet capture and inspection utility for observing network traffic at the packet level.',
+    stack: ['Networking', 'Linux', 'Traffic Analysis'],
+    build: [
+      'Created a packet sniffer to capture and examine network packets flowing across an interface.',
+      'Strengthens understanding of protocol headers, traffic behavior, and network defense.',
+    ],
+    features: [
+      'Packet-level traffic inspection',
+      'Protocol visibility',
+      'Hands-on network diagnostics',
+    ],
+    metrics: [],
     palette: { from: '#04121f', via: '#0f4c6e', to: '#05080d', accent: '#4cc9ff' },
     motif: 'tenants',
   },
@@ -180,62 +278,40 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
-    id: 'algouniversity',
-    title: 'Tech Fellow',
-    org: 'AlgoUniversity',
-    detail: 'Selected through competitive national selection — advanced DSA, algorithm optimization, and competitive coding.',
-    laurel: 'National Selection',
+    id: 'fortinet-fcf',
+    title: 'Certified Fundamentals',
+    org: 'Fortinet',
+    detail: 'Fortinet Certified Fundamentals in Cybersecurity — backed by Fortinet.',
+    laurel: 'Fortinet Certified',
   },
   {
-    id: 'flipkart-grid',
-    title: 'Semi-Finalist',
-    org: 'Flipkart GRiD 7.0',
-    detail: 'Competed among top national engineering talent.',
-    laurel: 'Semi-Finalist',
-    link: 'https://drive.google.com/file/d/16pXA2hssyJqlYMr27wfi6U4bjKDLvh9f/view?usp=drive_link',
+    id: 'tata-forage-genai',
+    title: 'Gen AI Data Analytics',
+    org: 'TATA & Forage',
+    detail: 'Gen AI Powered Data Analytics — backed by TATA & Forage.',
+    laurel: 'Industry Backed',
   },
   {
-    id: 'branch-topper',
-    title: 'AIML Branch Topper',
-    org: 'B.Tech AI & ML',
-    detail: '9.24 SGPA for the semester.',
-    laurel: 'Branch Topper',
+    id: 'freelance-sec',
+    title: 'Freelance Security',
+    org: '2023 – Present',
+    detail: 'Website security auditing, basic penetration testing, Wi-Fi security, WordPress hardening, and awareness training.',
+    laurel: 'Field Practice',
   },
   {
-    id: 'competitive-coding',
-    title: '850+ Problems Solved',
-    org: 'LeetCode • GFG • CodeChef',
-    detail: 'LeetCode: 350+ DSA problems (peak rating 1442). GFG: 300+ problems (rating 1436). CodeChef: 200+ problems.',
-    laurel: 'Competitive Coding',
-  },
-  {
-    id: 'hackerrank',
-    title: '5-Star Badges',
-    org: 'HackerRank',
-    detail: '5-star badges in C, Python, Java, and SQL.',
-    laurel: 'Four Languages',
+    id: 'dj-spectra',
+    title: 'Photography Head',
+    org: 'DJ Spectra · Sanjivani',
+    detail: 'Led the university photography team and managed backend screen display and audio control for campus events.',
+    laurel: 'Campus Leadership',
   },
 ];
 
-export type Certification = { issuer: string; name: string; link: string };
+export type Certification = { issuer: string; name: string; link?: string };
 
 export const certifications: Certification[] = [
-  { issuer: 'NPTEL', name: 'Database Management System', link: 'https://drive.google.com/file/d/1MqkJHchXeaGD4S8mzPmEGxEYddAsxAjN/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Fundamentals of Artificial Intelligence', link: 'https://drive.google.com/file/d/1GqyUQ-lrE-bHaN457t6fIdssgGG4HMXf/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Deep Learning', link: 'https://drive.google.com/file/d/1PWSRP5SQDPzkoTCF3A24eIJoSpTwgsff/view?usp=sharing' },
-  { issuer: 'AWS', name: 'AWS Certified AI Practitioner', link: 'https://drive.google.com/file/d/1h8e5p0a9T6f5gBaOP2ROfwWHZfkkspGn/view?usp=drive_link' },
-  { issuer: 'AWS', name: 'AWS Academy Graduate – Cloud Foundations', link: 'https://www.credly.com/badges/2d4810f9-3dbe-444d-99b9-61312ea5e7df/public_url' },
-  { issuer: 'MongoDB', name: 'MongoDB Certified Associate Developer', link: 'https://www.credly.com/badges/fd3362bd-743a-4c4d-a68e-b1fdc5d46811/public_url' },
-  { issuer: 'GitHub', name: 'GitHub Foundations', link: 'https://drive.google.com/file/d/1o0fkCAMRWTg1oMwxlqu6t6wnOpBv66Vq/view?usp=sharing' },
-  { issuer: 'Pearson', name: 'IT Specialist – HTML and CSS', link: 'https://www.credly.com/badges/e4a55298-e396-41d8-a032-283aafe9fab7/public_url' },
-  { issuer: 'Oracle', name: 'Java Certified Foundations Associate', link: 'https://drive.google.com/file/d/1g-yyceHtLg_k2RWiOIJqH0MMcGlaH90P/view?usp=sharing' },
-  { issuer: 'Oracle', name: 'Oracle Certified Foundations Associate – Database', link: 'https://drive.google.com/file/d/10-DzabbcH2vHrI6bAohoT8czKRZMa2kV/view?usp=drive_link' },
-  { issuer: 'Cisco', name: 'HTML Essentials', link: 'https://www.credly.com/badges/eb27ca95-3b2a-4948-bef9-0385d1d49055/public_url' },
-  { issuer: 'Cisco', name: 'CSS Essentials', link: 'https://www.credly.com/badges/3b37497f-6a61-4889-af3c-ed337a460a0b/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 1', link: 'https://www.credly.com/badges/9cdd4d55-6ecc-463f-b254-811ccdd0539c/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 2', link: 'https://www.credly.com/badges/0e1b036e-4318-4c8e-b750-2aca77314442/public_url' },
-  { issuer: 'Cisco', name: 'Python Essentials 1', link: 'https://www.credly.com/badges/0e21e3eb-d8ef-4770-95d7-dcbd6f8696b1/public_url' },
-  { issuer: 'Udemy', name: 'Microsoft Azure Hands-On Training (AZ-900, AZ-104, AZ-305)', link: 'https://drive.google.com/file/d/1KrXClhY0nJ3Acxs7DioNf4Q1rpaMvgPT/view?usp=sharing' },
+  { issuer: 'Fortinet', name: 'Fortinet Certified Fundamentals in Cybersecurity' },
+  { issuer: 'TATA & Forage', name: 'Gen AI Powered Data Analytics' },
 ];
 
 export type Skill = { name: string; mono: string; note?: string };
@@ -243,112 +319,77 @@ export type SkillCategory = { id: string; title: string; subtitle: string; skill
 
 export const skillCategories: SkillCategory[] = [
   {
-    id: 'languages',
-    title: 'Languages',
-    subtitle: 'Java is the primary language',
+    id: 'cybersecurity',
+    title: 'Cybersecurity',
+    subtitle: 'Offensive & defensive fundamentals',
     skills: [
-      { name: 'Java', mono: 'Jv', note: 'Primary' },
-      { name: 'Python', mono: 'Py' },
-      { name: 'C', mono: 'C' },
-      { name: 'C++', mono: 'C+' },
+      { name: 'Ethical Hacking', mono: 'Eh', note: 'Core' },
+      { name: 'Penetration Testing', mono: 'Pt' },
+      { name: 'Vulnerability Assessment', mono: 'Va' },
+      { name: 'Website Security Auditing', mono: 'Wa' },
+      { name: 'Malware Scanning', mono: 'Ms' },
+      { name: 'WordPress Security', mono: 'Wp' },
+      { name: 'Firewall & Antivirus', mono: 'Fw' },
+      { name: 'Security Awareness', mono: 'Sa' },
     ],
   },
   {
-    id: 'frontend',
-    title: 'Frontend',
-    subtitle: 'Interfaces & the web platform',
+    id: 'networking',
+    title: 'Networking',
+    subtitle: 'Protocols, traffic & wireless security',
     skills: [
-      { name: 'React', mono: 'Re' },
-      { name: 'HTML', mono: 'Ht' },
-      { name: 'CSS', mono: 'Cs' },
-      { name: 'JavaScript', mono: 'Js' },
+      { name: 'Networking', mono: 'Nw', note: 'Core' },
+      { name: 'Wi-Fi Security', mono: 'Wf' },
+      { name: 'Port Scanning', mono: 'Ps' },
+      { name: 'Packet Sniffing', mono: 'Pk' },
     ],
   },
   {
-    id: 'backend',
-    title: 'Backend',
-    subtitle: 'Server-side logic',
+    id: 'programming',
+    title: 'Programming',
+    subtitle: 'Scripting & security utilities',
     skills: [
-      { name: 'Node.js', mono: 'No' },
-      { name: 'Express.js', mono: 'Ex' },
+      { name: 'Python', mono: 'Py', note: 'Primary' },
+      { name: 'Programming', mono: 'Pr' },
     ],
   },
   {
-    id: 'infra',
-    title: 'Infra & Tools',
-    subtitle: 'Shipping & architecture',
+    id: 'tools',
+    title: 'Systems & Tools',
+    subtitle: 'Operating systems, tools & event tech',
     skills: [
-      { name: 'Docker', mono: 'Dk' },
-      { name: 'Docker Compose', mono: 'Dc' },
-      { name: 'REST APIs', mono: 'Ap' },
-      { name: 'Microservices', mono: 'Ms' },
-      { name: 'JWT Auth', mono: 'Jw' },
-      { name: 'Git / GitHub', mono: 'Gt' },
-      { name: 'Postman', mono: 'Pm' },
-    ],
-  },
-  {
-    id: 'databases',
-    title: 'Databases',
-    subtitle: 'Indexing • Normalization',
-    skills: [
-      { name: 'PostgreSQL', mono: 'Pg' },
-      { name: 'MongoDB', mono: 'Mg' },
-      { name: 'MySQL', mono: 'My' },
-    ],
-  },
-  {
-    id: 'fundamentals',
-    title: 'CS Fundamentals',
-    subtitle: 'The foundations',
-    skills: [
-      { name: 'DSA', mono: 'Ds' },
-      { name: 'OS', mono: 'Os' },
-      { name: 'CN', mono: 'Cn' },
-      { name: 'DBMS', mono: 'Db' },
-      { name: 'OOPs', mono: 'Oo' },
-      { name: 'Collections', mono: 'Co' },
-      { name: 'Multithreading', mono: 'Mt' },
-    ],
-  },
-  {
-    id: 'interests',
-    title: 'Interests',
-    subtitle: 'Coming soon to the series',
-    skills: [
-      { name: 'System Design', mono: 'Sd' },
-      { name: 'Cloud Computing (AWS)', mono: 'Aw' },
-      { name: 'Machine Learning', mono: 'Ml' },
+      { name: 'Linux', mono: 'Lx', note: 'Core' },
+      { name: 'Security Tools', mono: 'St' },
+      { name: 'System Cleanup', mono: 'Sc' },
+      { name: 'Screen & Audio Control', mono: 'Av' },
+      { name: 'Event Photography', mono: 'Ph' },
     ],
   },
 ];
 
 /**
  * Factual cross-references shown when a skill card is hovered/tapped:
- * where the skill appears in the projects, certifications or achievements on the resume.
+ * where the skill appears across projects, experience, or certifications on the resume.
  */
 export const skillEvidence: Record<string, string[]> = {
-  Java: ['Oracle Java Certified Foundations Associate', 'HackerRank 5-star'],
-  Python: ['PolicyGuard AI', 'Cisco Python Essentials 1', 'HackerRank 5-star'],
-  C: ['HackerRank 5-star'],
-  React: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  HTML: ['Pearson IT Specialist – HTML and CSS', 'Cisco HTML Essentials'],
-  CSS: ['Pearson IT Specialist – HTML and CSS', 'Cisco CSS Essentials'],
-  JavaScript: ['Cisco JavaScript Essentials 1 & 2'],
-  'Node.js': ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  'Express.js': ['Payment Gateway System'],
-  Docker: ['Payment Gateway System'],
-  'Docker Compose': ['Multi-Tenant SaaS Platform'],
-  'REST APIs': ['PolicyGuard AI'],
-  Microservices: ['Payment Gateway System'],
-  'JWT Auth': ['Multi-Tenant SaaS Platform'],
-  'Git / GitHub': ['GitHub Foundations'],
-  PostgreSQL: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  MongoDB: ['MongoDB Certified Associate Developer'],
-  DBMS: ['NPTEL Database Management System', 'Oracle Database Foundations'],
-  DSA: ['AlgoUniversity Tech Fellow', '850+ problems solved'],
-  'Cloud Computing (AWS)': ['AWS Certified AI Practitioner', 'AWS Academy Cloud Foundations'],
-  'Machine Learning': ['B.Tech AI & ML', 'NPTEL Deep Learning'],
+  'Ethical Hacking': ['B.Tech Cyber Security', 'Freelance Security Practice'],
+  'Penetration Testing': ['Freelance Website & App Testing', 'Port Scanner'],
+  'Vulnerability Assessment': ['Freelance Auditing & Reporting'],
+  'Website Security Auditing': ['Small Business Security Audits'],
+  'Malware Scanning': ['System Cleanup & Keylogger Detection Tool'],
+  'WordPress Security': ['Secure WordPress Setup & Protection'],
+  'Firewall & Antivirus': ['Freelance Endpoint Hardening'],
+  'Security Awareness': ['Training for Students & Staff', 'Phishing Link Detection'],
+  Networking: ['Network Scanner', 'Packet Sniffer', 'Port Scanner'],
+  'Wi-Fi Security': ['Freelance Wi-Fi & Network Setup'],
+  'Port Scanning': ['Port Scanner Project'],
+  'Packet Sniffing': ['Packet Sniffer Project'],
+  Python: ['Password Strength Checker', 'Network Scanner'],
+  Programming: ['Login Authentication System', 'Phishing Link Detection'],
+  Linux: ['Security Fundamentals', 'Packet Sniffer'],
+  'Security Tools': ['Fortinet Certified Fundamentals', 'Keylogger & Phishing Detection'],
+  'Screen & Audio Control': ['DJ Spectra Committee, Sanjivani University'],
+  'Event Photography': ['Photography Head, DJ Spectra Committee'],
 };
 
 export type Episode = {
@@ -377,129 +418,105 @@ const jade: Palette = { from: '#03150f', via: '#0d5a40', to: '#050a08', accent: 
 export const seasons: Season[] = [
   {
     number: 1,
-    title: 'The Beginning',
-    period: '2021 – 2023',
-    synopsis: 'Intermediate years at Sri Chaitanya Junior College, Kakinada — Mathematics, Physics and Chemistry.',
+    title: 'Early Freelance Practice',
+    period: '2023 – Present',
+    synopsis: 'Hands-on cybersecurity freelancing — helping businesses, students, and everyday users stay secure.',
     episodes: [
       {
         code: 'S01 E01',
-        title: 'The Foundation',
-        description: 'BIEAP, MPC at Sri Chaitanya Junior College, Kakinada — finishing with a score of 925/1000.',
-        tags: ['MPC', 'BIEAP'],
-        runtime: 'Jun 2021 – May 2023',
+        title: 'Security Auditing',
+        description: 'Website security auditing, basic penetration testing, and vulnerability assessment & reporting for small businesses.',
+        tags: ['Auditing', 'VAPT', 'Reporting'],
+        runtime: '2023 – Present',
+        palette: crimson,
+      },
+      {
+        code: 'S01 E02',
+        title: 'Hardening & Defense',
+        description: 'Wi-Fi/network security setup, firewall and antivirus configuration, malware scanning, and secure WordPress protection.',
+        tags: ['Network Security', 'WordPress', 'Malware Cleanup'],
+        runtime: 'Freelance',
         palette: amber,
+      },
+      {
+        code: 'S01 E03',
+        title: 'Awareness & Consultation',
+        description: 'Cybersecurity awareness training for students and staff alongside social media and account security consultation.',
+        tags: ['Awareness Training', 'Account Security'],
+        runtime: 'Freelance',
+        palette: jade,
       },
     ],
   },
   {
     number: 2,
-    title: 'Enter: AI & ML',
-    period: '2023 – Present',
-    synopsis: 'B.Tech in Artificial Intelligence and Machine Learning at Aditya Engineering College, Surampalem.',
+    title: 'Higher Secondary',
+    period: '2024 – 2025',
+    synopsis: 'Higher Secondary (12th Science) under Maharashtra Board.',
     episodes: [
       {
         code: 'S02 E01',
-        title: 'The Engineer',
-        description: 'Bachelor of Technology in Artificial Intelligence and Machine Learning — CGPA 9.10.',
-        tags: ['B.Tech', 'AI & ML', 'CGPA 9.10'],
-        runtime: 'Oct 2023 – Present',
-        palette: violet,
-      },
-      {
-        code: 'S02 E02',
-        title: 'The Topper',
-        description: 'AIML Branch Topper with a 9.24 SGPA for the semester.',
-        tags: ['9.24 SGPA', 'Branch Topper'],
-        runtime: 'One semester',
-        palette: crimson,
-      },
-      {
-        code: 'S02 E03',
-        title: 'The Problem Solver',
-        description: 'LeetCode 350+ (peak 1442), GFG 300+ (1436), CodeChef 200+ and HackerRank 5-star badges in C, Python, Java and SQL.',
-        tags: ['DSA', 'LeetCode', 'GFG', 'CodeChef', 'HackerRank'],
-        runtime: '850+ problems',
-        palette: jade,
+        title: '12th Science',
+        description: 'Completed Higher Secondary (12th Science) under Maharashtra Board with 60.00%.',
+        tags: ['Maharashtra Board', '12th Science', '60.00%'],
+        runtime: '2024 – 2025',
+        palette: ocean,
       },
     ],
   },
   {
     number: 3,
-    title: 'Learning to Build',
-    period: '2025 – 2026',
-    synopsis: 'One year of intensive Full-Stack Development training as a Trainee at Technical Hub Pvt Ltd.',
+    title: 'Enter: Cyber Security',
+    period: '2025 – Present',
+    synopsis: 'Pursuing B.Tech in Cyber Security at Sanjivani University while leading campus media & tech.',
     episodes: [
       {
         code: 'S03 E01',
-        title: 'The Trainee',
-        description: 'Intensive Full-Stack Development training covering frontend, backend, database integration and deployment workflows.',
-        tags: ['FSD', 'Frontend', 'Backend', 'Databases'],
-        runtime: 'May 2025 – Jun 2026',
-        palette: ocean,
-      },
-      {
-        code: 'S03 E02',
-        title: 'The Developer',
-        description: 'Developed responsive web applications — user interfaces, server-side logic and database connectivity.',
-        tags: ['React', 'Node.js', 'Express.js'],
-        runtime: 'Technical Hub',
+        title: 'The Undergraduate',
+        description: 'Pursuing Bachelor of Technology in Cyber Security at Sanjivani University — building foundations in Linux, networking, and ethical hacking.',
+        tags: ['B.Tech', 'Cyber Security', 'Sanjivani University'],
+        runtime: '2025 – Present',
         palette: violet,
       },
       {
-        code: 'S03 E03',
-        title: 'The Deployer',
-        description: 'Deployed and managed web applications with version control, debugging and end-to-end development practices.',
-        tags: ['Git / GitHub', 'Deployment'],
-        runtime: 'Technical Hub',
-        palette: jade,
+        code: 'S03 E02',
+        title: 'DJ Spectra Committee',
+        description: 'Photography Head at DJ Spectra Committee, Sanjivani University — leading event shoots, screen display, and audio control.',
+        tags: ['Photography Head', 'Event Tech', 'Leadership'],
+        runtime: 'Sanjivani University',
+        palette: amber,
       },
     ],
   },
   {
     number: 4,
-    title: 'Building Real Products',
-    period: '2026',
-    synopsis: 'Three Originals — an AI platform, a payment gateway and a multi-tenant SaaS — plus national-level recognition.',
+    title: 'Security Tools & Certs',
+    period: 'Projects & Credentials',
+    synopsis: 'Seven hands-on security & networking builds plus Fortinet and TATA & Forage credentials.',
     episodes: [
       {
         code: 'S04 E01',
-        title: 'The AI Builder',
-        description: 'PolicyGuard AI — LLM-based Q&A and key-information extraction across 500+ policy documents at 92% accuracy.',
-        tags: ['Python', 'NLP', 'LLM'],
-        runtime: '2026',
-        palette: crimson,
+        title: 'Python & Network Recon',
+        description: 'Built a Password Strength Checker, Network Scanner, Port Scanner, and Packet Sniffer to master network visibility.',
+        tags: ['Python', 'Networking', 'Recon'],
+        runtime: '4 Tools',
+        palette: ocean,
       },
       {
         code: 'S04 E02',
-        title: 'The Architect',
-        description: 'Payment Gateway System and Multi-Tenant SaaS Platform — state machines, microservices, tenant isolation and RBAC.',
-        tags: ['Node.js', 'PostgreSQL', 'Docker'],
-        runtime: '2026',
-        palette: amber,
+        title: 'Detection & Auth',
+        description: 'Built a Simple Keylogger Detection Tool, Phishing Link Detection utility, and Login Authentication System.',
+        tags: ['Detection', 'Auth', 'Defense'],
+        runtime: '3 Tools',
+        palette: crimson,
       },
       {
         code: 'S04 E03',
-        title: 'The Fellow',
-        description: 'Selected as a Tech Fellow at AlgoUniversity and reached the Semi-Finals of Flipkart GRiD 7.0.',
-        tags: ['AlgoUniversity', 'Flipkart GRiD 7.0'],
-        runtime: 'National stage',
-        palette: ocean,
-      },
-    ],
-  },
-  {
-    number: 5,
-    title: "What's Next",
-    period: 'Now streaming',
-    synopsis: 'The interests on the resume point to the next arc of the story.',
-    episodes: [
-      {
-        code: 'S05 E01',
-        title: 'The Next Chapter',
-        description: 'Exploring System Design, Cloud Computing (AWS) and Machine Learning.',
-        tags: ['System Design', 'AWS', 'Machine Learning'],
-        runtime: 'In production',
-        palette: violet,
+        title: 'Certified Foundations',
+        description: 'Earned Fortinet Certified Fundamentals in Cybersecurity and completed Gen AI Powered Data Analytics (TATA & Forage).',
+        tags: ['Fortinet', 'TATA & Forage'],
+        runtime: '2 Credentials',
+        palette: jade,
       },
     ],
   },
@@ -508,16 +525,16 @@ export const seasons: Season[] = [
 export type TopPick = { label: string; title: string; detail: string; palette: Palette };
 
 export const topPicks: TopPick[] = [
-  { label: 'Primary language', title: 'Java', detail: 'Listed as primary on the resume • Oracle certified', palette: amber },
-  { label: 'The AI Original', title: 'PolicyGuard AI', detail: '500+ documents • 92% accuracy', palette: crimson },
-  { label: 'Biggest stage', title: 'Flipkart GRiD 7.0', detail: 'Semi-Finalist', palette: ocean },
-  { label: 'National selection', title: 'AlgoUniversity', detail: 'Tech Fellow', palette: violet },
-  { label: 'Academic high', title: 'Branch Topper', detail: '9.24 SGPA in AI & ML', palette: jade },
-  { label: 'Cloud credential', title: 'AWS AI Practitioner', detail: 'AWS Certified', palette: amber },
-  { label: 'Problems solved', title: '850+', detail: 'LeetCode 350+ • GFG 300+ • CodeChef 200+', palette: crimson },
-  { label: 'The training arc', title: '1 Year of FSD', detail: 'Technical Hub Pvt Ltd', palette: ocean },
-  { label: 'Database credential', title: 'MongoDB', detail: 'Certified Associate Developer', palette: jade },
-  { label: 'Current focus', title: 'System Design', detail: 'with Cloud (AWS) & Machine Learning', palette: violet },
+  { label: 'Core discipline', title: 'Cyber Security', detail: 'B.Tech at Sanjivani University (2025 – Present)', palette: crimson },
+  { label: 'Security certification', title: 'Fortinet FCF', detail: 'Certified Fundamentals in Cybersecurity', palette: amber },
+  { label: 'Industry program', title: 'TATA & Forage', detail: 'Gen AI Powered Data Analytics', palette: ocean },
+  { label: 'Field experience', title: 'Freelancer', detail: 'Auditing, VAPT & security setup since 2023', palette: jade },
+  { label: 'Primary language', title: 'Python', detail: 'Password Strength Checker & Network Scanner', palette: violet },
+  { label: 'Traffic analysis', title: 'Packet Sniffer', detail: 'Packet-level inspection & protocol visibility', palette: ocean },
+  { label: 'Recon tool', title: 'Port Scanner', detail: 'Enumerating open ports & exposed services', palette: jade },
+  { label: 'Threat defense', title: 'Phishing Detection', detail: 'Inspecting links for deceptive patterns', palette: crimson },
+  { label: 'Endpoint check', title: 'Keylogger Detector', detail: 'Spotting suspicious host-level activity', palette: amber },
+  { label: 'Campus leadership', title: 'DJ Spectra', detail: 'Photography Head & event backend tech', palette: violet },
 ];
 
 /** Slides for the "▶ Play Intro" cinematic sequence. */
@@ -526,44 +543,47 @@ export type IntroSlide = { kicker: string; title: string; lines: string[]; chips
 export const introSlides: IntroSlide[] = [
   {
     kicker: 'Education',
-    title: 'B.Tech · AI & ML',
-    lines: ['Aditya Engineering College, Surampalem', 'October 2023 – Present'],
-    chips: ['CGPA 9.10'],
+    title: 'B.Tech · Cyber Security',
+    lines: ['Sanjivani University', '2025 – Present (Pursuing)'],
+    chips: ['Cyber Security', 'Networking', 'Linux'],
   },
   {
-    kicker: 'Skills',
-    title: 'Java first.',
-    lines: ['Python, C, C++ · React, Node.js, Express.js', 'PostgreSQL, MongoDB, MySQL · Docker, REST, JWT'],
-    chips: ['Java', 'Python', 'React', 'Node.js', 'Docker', 'PostgreSQL'],
+    kicker: 'Core Stack',
+    title: 'Security First.',
+    lines: ['Ethical Hacking · Penetration Testing · Networking', 'Python · Linux · Vulnerability Assessment'],
+    chips: ['Ethical Hacking', 'Python', 'Linux', 'Networking', 'VAPT'],
   },
   {
-    kicker: 'Training',
-    title: 'The Training Arc',
-    lines: ['One year of intensive Full‑Stack Development training', 'Trainee · Technical Hub Pvt Ltd · May 2025 – June 2026', 'Frontend · Backend · Databases · Deployment'],
+    kicker: 'Experience',
+    title: 'In The Field',
+    lines: [
+      'Freelancer · 2023 – Present',
+      'Website Auditing · VAPT · Wi-Fi Security · WordPress Hardening',
+      'Photography Head · DJ Spectra Committee, Sanjivani University',
+    ],
   },
   {
     kicker: 'Projects',
-    title: 'Three Originals',
-    lines: ['PolicyGuard AI — 500+ documents, 92% accuracy', 'Payment Gateway — 1,000+ transactions, 99.8% uptime', 'Multi-Tenant SaaS — 50+ tenants, zero unauthorized access'],
+    title: '7 Security Builds',
+    lines: [
+      'Password Strength Checker · Network Scanner · Port Scanner',
+      'Packet Sniffer · Phishing Link Detection',
+      'Simple Keylogger Detection Tool · Login Authentication System',
+    ],
   },
   {
-    kicker: 'Achievements',
-    title: 'Top Moments',
-    lines: ['Tech Fellow — AlgoUniversity', 'Semi-Finalist — Flipkart GRiD 7.0', 'AIML Branch Topper — 9.24 SGPA'],
+    kicker: 'Credentials',
+    title: 'Verified Foundations',
+    lines: ['Fortinet Certified Fundamentals in Cybersecurity', 'Gen AI Powered Data Analytics — TATA & Forage'],
   },
   {
-    kicker: 'Certified',
-    title: '16 Certifications',
-    lines: ['AWS · MongoDB · Oracle · GitHub · Pearson', 'NPTEL · Cisco · Udemy'],
-  },
-  {
-    kicker: 'Current mission',
+    kicker: 'Current focus',
     title: 'Now exploring',
-    lines: ['System Design · Cloud Computing (AWS) · Machine Learning'],
+    lines: ['Penetration Testing · System Security · Modern Cybersecurity Tools'],
   },
 ];
 
-export type ProfileId = 'sushmita' | 'recruiter' | 'developer' | 'creative';
+export type ProfileId = 'yash' | 'recruiter' | 'developer' | 'creative';
 export type SectionId = 'about' | 'journey' | 'originals' | 'picks' | 'skills' | 'moments' | 'story';
 
 export const viewerProfiles: {
@@ -574,8 +594,8 @@ export const viewerProfiles: {
   order: SectionId[];
 }[] = [
   {
-    id: 'sushmita',
-    name: 'Sushmita',
+    id: 'yash',
+    name: 'Yash',
     blurb: 'The full series, in order',
     color: '#e5132b',
     order: ['about', 'journey', 'originals', 'picks', 'skills', 'moments', 'story'],
@@ -589,8 +609,8 @@ export const viewerProfiles: {
   },
   {
     id: 'developer',
-    name: 'Developer',
-    blurb: 'Projects, stack & GitHub first',
+    name: 'Security / Tech',
+    blurb: 'Projects, stack & tools first',
     color: '#46e3a8',
     order: ['originals', 'skills', 'journey', 'moments', 'about', 'picks', 'story'],
   },
@@ -606,9 +626,9 @@ export const viewerProfiles: {
 export const sectionMeta: Record<SectionId, { nav: string; card: string; meta: string; palette: Palette }> = {
   about: { nav: 'About', card: 'About Me', meta: 'The Pilot • Education & training', palette: violet },
   journey: { nav: 'Journey', card: 'My Journey', meta: `${seasons.length} Seasons • ${seasons.reduce((n, s) => n + s.episodes.length, 0)} Episodes`, palette: amber },
-  originals: { nav: 'Originals', card: 'My Projects', meta: `${projects.length} Originals • 2026`, palette: crimson },
+  originals: { nav: 'Originals', card: 'My Projects', meta: `${projects.length} Originals`, palette: crimson },
   picks: { nav: 'Top Picks', card: 'Top Picks', meta: 'Top 10 from the resume', palette: jade },
   skills: { nav: 'Skills', card: 'My Skills', meta: `${skillCategories.length} Categories`, palette: ocean },
   moments: { nav: 'Moments', card: 'My Achievements', meta: `${achievements.length} Moments • ${certifications.length} Certifications`, palette: crimson },
-  story: { nav: 'Resume', card: 'The Full Story', meta: 'Resume • View & download', palette: violet },
+  story: { nav: 'Resume', card: 'The Full Story', meta: 'Resume • View & print', palette: violet },
 };

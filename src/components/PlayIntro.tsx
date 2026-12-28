@@ -4,6 +4,7 @@ import { introSlides, profile } from '../data/portfolio';
 import { useScrollLock } from '../hooks/smoothScroll';
 import { useReducedMotionPref } from '../hooks/useMedia';
 import { EASE } from './fx';
+import { PortraitVisual } from './Poster';
 
 const SLIDE_MS = 3600;
 
@@ -100,11 +101,9 @@ export default function PlayIntro({ onClose }: { onClose: () => void }) {
         transition={{ duration: phase === 'zoom' ? 1.7 : 1.2, ease: [0.7, 0, 0.2, 1], times: phase === 'zoom' ? [0, 0.3, 1] : undefined }}
         style={{ transformOrigin: '50% 30%' }}
       >
-        <img
-          src={profile.portrait.src}
-          srcSet={profile.portrait.srcSet}
+        <PortraitVisual
           sizes="100vw"
-          alt=""
+          decorative
           className="h-[88vh] w-auto max-w-none object-contain [mask-image:linear-gradient(to_bottom,black_60%,transparent)]"
         />
       </motion.div>

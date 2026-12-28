@@ -36,19 +36,30 @@ export default function ResumeSection({ onView }: { onView: () => void }) {
               </button>
             </Magnetic>
             <Magnetic className="w-full">
-              <a
-                href={profile.resumePdf}
-                download="Sushmita_Dasari_Resume.pdf"
-                data-cursor="link"
-                className="glass flex min-h-12 w-full items-center justify-center gap-2 rounded-md px-6 text-[15px] font-semibold text-bone transition hover:bg-white/15"
-              >
-                ⤓ Download Resume
-              </a>
+              {profile.resumePdf ? (
+                <a
+                  href={profile.resumePdf}
+                  download={`${profile.displayName.replace(/\s+/g, '_')}_Resume.pdf`}
+                  data-cursor="link"
+                  className="glass flex min-h-12 w-full items-center justify-center gap-2 rounded-md px-6 text-[15px] font-semibold text-bone transition hover:bg-white/15"
+                >
+                  ⤓ Download Resume
+                </a>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  data-cursor="link"
+                  className="glass flex min-h-12 w-full items-center justify-center gap-2 rounded-md px-6 text-[15px] font-semibold text-bone transition hover:bg-white/15"
+                >
+                  ⎙ Print / Save PDF
+                </button>
+              )}
             </Magnetic>
           </div>
           <dl className="mt-8 grid grid-cols-3 gap-px overflow-hidden rounded-xl bg-white/10 text-center">
             {[
-              { v: education[0].score.replace('CGPA ', ''), k: 'CGPA' },
+              { v: 'B.Tech', k: 'Cyber Sec' },
               { v: String(projects.length), k: 'Originals' },
               { v: String(certifications.length), k: 'Certs' },
             ].map((s) => (
@@ -100,13 +111,25 @@ export function ResumeSheet() {
           <a href={`mailto:${profile.email}`} className="block hover:text-bone">
             {profile.email}
           </a>
-          <a href={profile.links.linkedin} target="_blank" rel="noreferrer" className="hover:text-bone">
-            LinkedIn ↗
+          <a href={`tel:${profile.phone.replace(/\s+/g, '')}`} className="block hover:text-bone">
+            {profile.phone}
           </a>
-          {' · '}
-          <a href={profile.links.github} target="_blank" rel="noreferrer" className="hover:text-bone">
-            GitHub ↗
-          </a>
+          <p className="text-smoke">{profile.location}</p>
+          {(profile.links.linkedin || profile.links.github) && (
+            <div className="mt-1">
+              {profile.links.linkedin && (
+                <a href={profile.links.linkedin} target="_blank" rel="noreferrer" className="hover:text-bone">
+                  LinkedIn ↗
+                </a>
+              )}
+              {profile.links.linkedin && profile.links.github && ' · '}
+              {profile.links.github && (
+                <a href={profile.links.github} target="_blank" rel="noreferrer" className="hover:text-bone">
+                  GitHub ↗
+                </a>
+              )}
+            </div>
+          )}
         </div>
       </header>
 
@@ -129,7 +152,7 @@ export function ResumeSheet() {
 
           <H>Work Experience</H>
           {experience.map((x) => (
-            <div key={x.company}>
+            <div key={x.company} className="mb-4 last:mb-0">
               <div className="flex flex-wrap justify-between gap-x-3">
                 <p className="text-sm font-semibold text-bone">
                   {x.company} — {x.role}
@@ -188,6 +211,13 @@ export function ResumeSheet() {
               .map((iss) => `${iss}: ${certifications.filter((c) => c.issuer === iss).map((c) => c.name).join(', ')}`)
               .join(' · ')}
           </p>
+
+          <H>Reference</H>
+          <div className="text-xs leading-relaxed text-mist">
+            <p className="font-semibold text-bone">{profile.reference.name}</p>
+            <p>{profile.reference.email}</p>
+            <p>{profile.reference.phone}</p>
+          </div>
         </div>
       </div>
     </article>
